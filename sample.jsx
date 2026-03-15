@@ -6,10 +6,11 @@ export default function App() {
 
   return (
     <div>
-      <h1>Git Learning</h1>
+      <h1>Git Learning advanced</h1>
       <button onClick={()=>setCount(count+1)}>
         Count {count}
       </button>
     </div>
   );
 }
+
