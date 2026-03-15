@@ -1,12 +1,15 @@
-import React from "react";
+import React, {useState} from "react";
 
-function App() {
+export default function App() {
+
+  const [count,setCount] = useState(0);
+
   return (
     <div>
-      <h1>Hello GitHub Learning!</h1>
-      <p>This is our example JSX project.</p>
+      <h1>Git Learning</h1>
+      <button onClick={()=>setCount(count+1)}>
+        Count {count}
+      </button>
     </div>
   );
 }
-
-export default App;
